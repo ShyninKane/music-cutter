@@ -1,0 +1,12 @@
+# Example timestamps file — YouTube style
+# Both "MM:SS Name" and "MM:SS - Name" formats are supported.
+# Lines starting with # are ignored.
+
+0:00 Elegy of Emptiness
+3:13 - Beneath the Clouds
+7:45 fantasy keys - Teldrassil - piano
+12:30 Song of Storms (orchestral)
+18:04 - Dire Dire Docks
+23:19 Aquatic Ambience
+57:56 Gerudo Valley
+1:02:34 - Credits Suite

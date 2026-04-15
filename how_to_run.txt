@@ -1,0 +1,1 @@
+python music_cutter.py --input-dir .albums --output-dir .tracks
